@@ -1,0 +1,19 @@
+Order ID,Customer,Product,Category,Quantity,Price
+ORD001,Rahul,Laptop,Electronics,2.0,50000
+ORD002,Aman,Laptop,Electronics,2.0,25000
+ORD003,Priya,Laptop,Electronics,3.0,15000
+ORD004,Rahul,Phone,Electronics,1.0,35000
+ORD005,Neha,Laptop,Electronics,2.0,20000
+ORD006,Aman,Phone,Electronics,1.0,20000
+ORD007,Priya,Tablet,Electronics,2.0,12500
+ORD008,Rahul,Laptop,Electronics,1.0,30000
+ORD009,Karan,Laptop,Electronics,2.0,11000
+ORD010,Neha,Headphones,Electronics,2.0,9000
+ORD011,Aman,Chair,Furniture,2.0,8000
+ORD012,Karan,Monitor,Electronics,2.0,23000
+ORD013,Priya,Mouse,Accessories,1.0,1000
+ORD014,Neha,Keyboard,Accessories,1.0,1000
+ORD015,Karan,Water Bottle,Accessories,1.0,1000
+ORD003,Priya,Laptop,Electronics,3.0,15000
+ORD016,Simran,Tablet,Electronics,,12000
+ORD017,,Phone,Electronics,1.0,18000
